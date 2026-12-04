@@ -7,11 +7,13 @@
   <title>Rudra Banerjee | Full-Stack Software Engineer</title>
   <meta name="description"
     content="Portfolio of a Software Engineer building with React, Next.js, TypeScript, Node.js, PostgreSQL and AWS.">
+  <link rel="icon" type="image/png" href="./assets/favicon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap"
     rel="stylesheet">
+  <script>try { var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"); document.documentElement.dataset.theme = t } catch (e) { document.documentElement.dataset.theme = "dark" }</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -24,11 +26,13 @@
 
   <header class="nav glass">
     <a href="#home" class="logo">&lt;/&gt; RB</a>
+
     <button class="burger neu" id="burger" aria-label="Open menu"><span></span><span></span></button>
     <nav id="menu">
       <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a
         href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
+    <button class="theme neu" id="theme" aria-label="Toggle dark and light mode"><span id="ticon">☀</span></button>
   </header>
 
   <main>
@@ -54,7 +58,7 @@
     </section>
 
     <section class="stats">
-      <div class="glass stat rv"><b data-n="10">0</b><span>Projects shipped or in progress</span></div>
+      <div class="glass stat rv"><b data-n="3">0</b><span>Projects shipped or in progress</span></div>
       <div class="glass stat rv" style="--d:.1s"><b data-n="6">0</b><span>Certifications</span></div>
       <div class="glass stat rv" style="--d:.2s"><b data-n="20" data-s="+">0</b><span>Technologies used</span></div>
       <div class="glass stat rv" style="--d:.3s"><b data-n="3">0</b><span>Internships completed</span></div>
@@ -147,6 +151,15 @@
             <p class="meta">Internship · Remote · Dec 2024 – Jan 2025</p>
             <ul>
               <li>Completed an internship in collaboration with IBM, using Python and data analysis skills.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl rv">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <h3>Data Analysis Intern, IBM CSRBOX</h3>
+            <p class="meta">Dec 2024 – Jan 2025</p>
+            <ul>
               <li>Analyzed a car dataset.</li>
             </ul>
           </div>
@@ -158,6 +171,15 @@
             <p class="meta">Internship · Remote · May 2024 – Jul 2024</p>
             <ul>
               <li>Completed the Infosys internship program with a project in AI and machine learning.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl rv">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <h3>AI Project Intern, Infosys Springboard</h3>
+            <p class="meta">May 2024 – Jul 2024</p>
+            <ul>
               <li>Worked on an anomaly detection project.</li>
             </ul>
           </div>
@@ -169,38 +191,19 @@
             <p class="meta">On-site · Nov 2023 – Jul 2024</p>
             <ul>
               <li>Built web projects with React.js as part of the Google Developer Student Club team.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl rv">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <h3>Web Dev Team Member, GDSC MAKAUT</h3>
+            <p class="meta">2023 – May 2024</p>
+            <ul>
               <li>Worked to promote consciousness among fellows of the college.</li>
             </ul>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="projects" class="sec">
-      <h2 class="title rv">Projects</h2>
-      <div class="grid">
-        <article class="glass card proj tilt rv">
-          <div class="thumb t1">IL</div>
-          <h3>Inkledger</h3>
-          <p>A personal project: invoice management for small businesses, built without the weight of an ERP. Includes
-            customers, reminders, soft delete and multilingual content.</p>
-          <div class="chips"><span>Node.js</span><span>PostgreSQL</span><span>AWS Lambda</span><span>Next.js</span>
-          </div>
-        </article>
-        <article class="glass card proj tilt rv" style="--d:.1s">
-          <div class="thumb t2">DA</div>
-          <h3>Dubai auction platform</h3>
-          <p>A production car auction frontend for the Dubai market, maintained with a safe branching and release
-            workflow.</p>
-          <div class="chips"><span>React.js</span><span>Next.js</span><span>TanStack</span></div>
-        </article>
-        <article class="glass card proj tilt rv" style="--d:.2s">
-          <div class="thumb t3">BN</div>
-          <h3>Banerjee's</h3>
-          <p>A website that brings my family's local grocery business online, with a polished UI and smooth animation.
-          </p>
-          <div class="chips"><span>React.js</span><span>MUI</span><span>Framer Motion</span></div>
-        </article>
       </div>
     </section>
 
@@ -231,7 +234,33 @@
         </div>
       </div>
     </section>
-
+    <section id="projects" class="sec">
+      <h2 class="title rv">Projects</h2>
+      <div class="grid">
+        <article class="glass card proj tilt rv">
+          <div class="thumb t1">IL</div>
+          <h3>Inkledger</h3>
+          <p>A personal project: invoice management for small businesses, built without the weight of an ERP. Includes
+            customers, reminders, soft delete and multilingual content.</p>
+          <div class="chips"><span>Node.js</span><span>PostgreSQL</span><span>AWS Lambda</span><span>Next.js</span>
+          </div>
+        </article>
+        <article class="glass card proj tilt rv" style="--d:.1s">
+          <div class="thumb t2">DA</div>
+          <h3>Dubai auction platform</h3>
+          <p>A production car auction frontend for the Dubai market, maintained with a safe branching and release
+            workflow.</p>
+          <div class="chips"><span>React.js</span><span>Next.js</span><span>TanStack</span></div>
+        </article>
+        <article class="glass card proj tilt rv" style="--d:.2s">
+          <div class="thumb t3">BN</div>
+          <h3>Banerjee's</h3>
+          <p>A website that brings my family's local grocery business online, with a polished UI and smooth animation.
+          </p>
+          <div class="chips"><span>React.js</span><span>MUI</span><span>Framer Motion</span></div>
+        </article>
+      </div>
+    </section>
 
     <section class="sec certs">
       <h2 class="title rv">Certifications</h2>
@@ -253,11 +282,15 @@
         <div class="links">
           <a class="neu mag" href="mailto:rudrabanerjee2002@gmail.com"><b>Email</b><br>rudrabanerjee2002@gmail.com</a>
           <a class="neu mag" href="tel:+918240363164"><b>Phone</b><br>8240363164</a>
+          <a class="neu mag" href="https://www.linkedin.com/in/rudra-banerjee-32a1712a1/" target="_blank"
+            rel="noopener noreferrer"><b>LinkedIn</b><br>Rudra Banerjee</a>
+          <a class="neu mag" href="https://github.com/RudraBanerjee/" target="_blank"
+            rel="noopener noreferrer"><b>Github</b><br>RudraBanerjee</a>
         </div>
       </div>
     </section>
   </main>
-  <footer>© <span id="yr"></span> Rudra Banerjee.</footer>
+  <footer>© <span id="yr"></span> Rudra Banerjee. Built with HTML, CSS and JavaScript.</footer>
   <script src="js/main.js"></script>
 </body>
 
